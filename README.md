@@ -65,4 +65,71 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 responsibleailabs-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://responsibleailabs.ai/
+
+**Areas:** Company
+
+## responsibleailabs-ai on APIs.io
+
+Everything profiled for responsibleailabs-ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/responsibleailabs-ai/](https://apis.io/providers/responsibleailabs-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [responsibleailabs-ai API](https://apis.io/apis/responsibleailabs-ai/responsibleailabs-ai-api/) — responsibleailabs-ai API as documented publicly: 8 operations. Contract generated from the documentation by API Evangelist (2026-11-23); not the provider's…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetRailscoreV1ConfigResponse](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-get-railscore-v1-config-response/)
+- [PostRailscoreV1ComplianceCheckResponse](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-post-railscore-v1-compliance-check-response/)
+- [PostRailscoreV1ComplianceDpdpEmitRequest](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-post-railscore-v1-compliance-dpdp-emit-request/)
+- [PostRailscoreV1ComplianceDpdpEmitResponse](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-post-railscore-v1-compliance-dpdp-emit-response/)
+- [PostRailscoreV1ComplianceDpdpScanResponse](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-post-railscore-v1-compliance-dpdp-scan-response/)
+- [PostRailscoreV1EvalResponse](https://apis.io/schemas/responsibleailabs-ai/responsibleailabs-ai-post-railscore-v1-eval-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Responsibleailabs Ai Context](https://apis.io/jsonld/responsibleailabs-ai/responsibleailabs-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [responsibleailabs-ai API Rules](https://apis.io/rules/responsibleailabs-ai/responsibleailabs-ai-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [responsibleailabs-ai Domain Security](https://apis.io/security/responsibleailabs-ai/responsibleailabs-ai-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Documentation](https://docs.responsibleailabs.ai/)
+- [Getting started](https://docs.responsibleailabs.ai/getting-started/quickstart)
+
+## API Evangelist rating
+
+**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+
+This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for responsibleailabs-ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/responsibleailabs-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
